@@ -63,5 +63,3 @@ myexe
 - Implementing different types of Linked Lists.
 - Understanding Stack and Queue operations.
 - Developing reusable Data Structures.
-
-GitHub: [Add Your GitHub Profile Link](https://github.com/)
