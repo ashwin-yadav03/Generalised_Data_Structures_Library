@@ -34,12 +34,11 @@ This library includes the following six data structures:
 
 ## Project Structure
 
-```text
 Generalised_Data_Structures_Library/
 │
 ├── README.md
-└── GeneralisedDS.cpp
-```
+├── GeneralisedDS.cpp
+└── LICENSE
 
 ## Compilation and Execution
 
