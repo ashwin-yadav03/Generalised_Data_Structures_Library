@@ -1,6 +1,7 @@
 # Generalised Data Structures Library using C++ Templates
 
 ## Description
+
 This project demonstrates a Generalised Data Structures Library implemented using C++ Templates.
 
 The main objective is to implement different data structures that can work with multiple data types such as `int`, `char`, `float`, and `double` without writing separate code for each data type.
@@ -22,8 +23,8 @@ This library includes the following six data structures:
 - Supports multiple data types.
 - Code reusability through Generic Programming.
 - Dynamic memory allocation.
-- Basic insertion, deletion and display operations.
-- Object-oriented programming approach.
+- Basic insertion, deletion, and display operations.
+- Object-Oriented Programming approach.
 
 ## Technologies Used
 
@@ -34,23 +35,26 @@ This library includes the following six data structures:
 
 ## Project Structure
 
+```text
 Generalised_Data_Structures_Library/
 │
 ├── README.md
 ├── GeneralisedDS.cpp
 └── LICENSE
+```
 
 ## Compilation and Execution
 
-Compile the program using:
+### Compile the Program
 
 ```bash
 g++ -std=c++11 GeneralisedDS.cpp -o myexe
 ```
 
-Run the program:
+### Run the Program
 
 **Windows:**
+
 ```bash
 myexe
 ```
